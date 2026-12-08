@@ -1,22 +1,20 @@
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-
-
-
+# Dependencies
 node_modules/
+
+# Build output
 dist/
-.vscode/
+dist-ssr/
+
+# Environment files
 .env
-.DS_Store
+.env.*
+*.env
 
-# Virtual Environment
-.venv/
-env/
-venv/
+# Logs
+*.log
+npm-debug.log*
 
-# Editor/IDE specific
+# Editor / IDE
 .vscode/
 .idea/
 *.swp
@@ -24,12 +22,3 @@ venv/
 # OS files
 .DS_Store
 Thumbs.db
-
-# Alembic cache
-alembic/versions/
-
-# Log files
-*.log
-
-# Sensitive configs
-*.env
